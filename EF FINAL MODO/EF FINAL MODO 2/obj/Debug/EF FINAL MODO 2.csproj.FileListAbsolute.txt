@@ -1,0 +1,8 @@
+D:\C#\ESTRUCTURA DE DATOS\practicas propias\EF FINAL MODO\EF FINAL MODO 2\bin\Debug\EF FINAL MODO 2.exe.config
+D:\C#\ESTRUCTURA DE DATOS\practicas propias\EF FINAL MODO\EF FINAL MODO 2\bin\Debug\EF FINAL MODO 2.exe
+D:\C#\ESTRUCTURA DE DATOS\practicas propias\EF FINAL MODO\EF FINAL MODO 2\bin\Debug\EF FINAL MODO 2.pdb
+D:\C#\ESTRUCTURA DE DATOS\practicas propias\EF FINAL MODO\EF FINAL MODO 2\obj\Debug\EF FINAL MODO 2.csproj.AssemblyReference.cache
+D:\C#\ESTRUCTURA DE DATOS\practicas propias\EF FINAL MODO\EF FINAL MODO 2\obj\Debug\EF FINAL MODO 2.csproj.CoreCompileInputs.cache
+D:\C#\ESTRUCTURA DE DATOS\practicas propias\EF FINAL MODO\EF FINAL MODO 2\obj\Debug\EF FINAL MODO 2.exe
+D:\C#\ESTRUCTURA DE DATOS\practicas propias\EF FINAL MODO\EF FINAL MODO 2\obj\Debug\EF FINAL MODO 2.pdb
+D:\C#\ESTRUCTURA DE DATOS\practicas propias\EF FINAL MODO\EF FINAL MODO 2\obj\Debug\EF FINAL MODO 2.exe.config
